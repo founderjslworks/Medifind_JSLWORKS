@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/assets/banner.png" alt="MediFind — Find your medicine. Right now." width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-%2B%20JavaScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/internship-Summer%202026-10B981?style=for-the-badge" alt="internship">
+  <img src="https://img.shields.io/badge/licence-Proprietary-111827?style=for-the-badge" alt="licence">
+  <img src="https://img.shields.io/badge/Made%20in-India-FF9933?style=for-the-badge" alt="Made in India">
+</p>
+
+<p align="center"><b>Proprietary software of JSL WORKS PVT LTD · Made in India with ❤ · Partho Ghosh</b><br>
+<a href="https://www.jslworks.in/">www.jslworks.in</a></p>
+
+---
+
 # Project Declaration
 
 **Project Name:** MediFind - Real-Time Medicine Availability Network
@@ -15,6 +31,8 @@ This project was developed by Team CodeBlooded (Group 5) as part of the Summer I
 MediFind is a real-time, location-based medicine discovery and reservation platform. It bridges the gap between patients and local pharmacies by allowing users to instantly check live inventory, compare prices, and reserve stock before leaving their homes. The platform is built with a robust role-based architecture, providing dedicated portals for Customers, Pharmacy Owners, Pharmacists, and Administrators.
 
 ---
+
+<p align="center"><img src="docs/assets/features.png" alt="What MediFind does" width="100%"></p>
 
 # Features
 
@@ -158,3 +176,13 @@ first_project/
 
 **Proprietary**
 This project and all associated intellectual property, branding, and technical frameworks are the exclusive property of **JSL WORKS Pvt Ltd**. Unauthorized reproduction, dissemination, or use outside the scope of the 45-Day Internship Journey is strictly prohibited.
+
+
+---
+
+<p align="center">
+  <img src="docs/assets/jslw-logo.jpg" alt="JSL WORKS" width="96"><br>
+  <b>JSL WORKS PVT LTD</b> · Ghaziabad, Uttar Pradesh, India<br>
+  Proprietary software of JSL WORKS PVT LTD · Made in India with ❤ · Partho Ghosh<br>
+  © 2026 JSL WORKS PVT LTD. All rights reserved. See <a href="LICENSE">LICENSE</a>.
+</p>
