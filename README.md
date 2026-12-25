@@ -13,7 +13,6 @@
 <a href="https://www.jslworks.in/">www.jslworks.in</a></p>
 
 ---
-
 # Project Declaration
 
 **Project Name:** MediFind - Real-Time Medicine Availability Network
@@ -25,13 +24,11 @@
 This project was developed by Team CodeBlooded (Group 5) as part of the Summer Internship 2026 program at JSL WORKS Pvt Ltd. All intellectual property, including logos, technical frameworks, and documentation, are the exclusive property of JSL WORKS Pvt Ltd, as per the Letter of Authorization provided by the company founder, Partho Ghosh.
 
 ---
-
 # Project Overview
 
 MediFind is a real-time, location-based medicine discovery and reservation platform. It bridges the gap between patients and local pharmacies by allowing users to instantly check live inventory, compare prices, and reserve stock before leaving their homes. The platform is built with a robust role-based architecture, providing dedicated portals for Customers, Pharmacy Owners, Pharmacists, and Administrators.
 
 ---
-
 <p align="center"><img src="docs/assets/features.png" alt="What MediFind does" width="100%"></p>
 
 # Features
@@ -45,7 +42,6 @@ MediFind is a real-time, location-based medicine discovery and reservation platf
 *   **Admin Console:** A centralized dashboard for platform administrators to verify new pharmacies, monitor user activity, and oversee platform health.
 
 ---
-
 # Technologies Used
 
 **Frontend**
@@ -64,7 +60,6 @@ MediFind is a real-time, location-based medicine discovery and reservation platf
 *   XLSX (Parsing Excel/CSV inventory uploads)
 
 ---
-
 # Folder Structure
 
 ```text
@@ -89,7 +84,6 @@ first_project/
 ```
 
 ---
-
 # Installation
 
 1.  **Clone the repository:**
@@ -120,7 +114,6 @@ first_project/
     ```
 
 ---
-
 # Running the Project
 
 1.  **Start the Backend Server:**
@@ -137,7 +130,6 @@ first_project/
     The application will open in your browser, typically at `http://127.0.0.1:5500`.
 
 ---
-
 # Screenshots
 
 *(Include screenshots of the application here before final submission)*
@@ -147,7 +139,6 @@ first_project/
 *   `Screenshot 4`: Pharmacist Prescription Review Queue
 
 ---
-
 # Team Members
 
 **Team CodeBlooded (Group 5)**
@@ -171,18 +162,22 @@ first_project/
     *   Conducted medicine demand modelling and designed the analytics dashboard. Created search and reservation charts, insight reports, metrics, and structured the platform's baseline mock data (`data.js`).
 
 ---
-
 # License
 
 **Proprietary**
 This project and all associated intellectual property, branding, and technical frameworks are the exclusive property of **JSL WORKS Pvt Ltd**. Unauthorized reproduction, dissemination, or use outside the scope of the 45-Day Internship Journey is strictly prohibited.
 
-
+<!-- JSLW-FOOTER:START (standard footer, do not edit by hand) -->
 ---
 
 <p align="center">
-  <img src="docs/assets/jslw-logo.jpg" alt="JSL WORKS" width="96"><br>
-  <b>JSL WORKS PVT LTD</b> · Ghaziabad, Uttar Pradesh, India<br>
-  Proprietary software of JSL WORKS PVT LTD · Made in India with ❤ · Partho Ghosh<br>
-  © 2026 JSL WORKS PVT LTD. All rights reserved. See <a href="LICENSE">LICENSE</a>.
+  <a href="https://www.jslworks.in/"><img src=".github/brand/jslw-logo.png" alt="JSL WORKS PVT LTD" width="110"></a>
 </p>
+<p align="center">
+  <b>Proprietary software of JSL WORKS PVT LTD</b> · Made in India with <img src=".github/brand/heart.svg" alt="❤" height="16" align="center"> · <b>Partho Ghosh</b>
+</p>
+<p align="center"><sub>
+  © 2026 JSL WORKS PVT LTD · Ghaziabad, Uttar Pradesh, India · All rights reserved<br>
+  <a href="https://www.jslworks.in/">www.jslworks.in</a> · <a href="mailto:owner@jslworks.in">owner@jslworks.in</a> · Proprietary — see <a href="LICENSE">LICENSE</a>
+</sub></p>
+<!-- JSLW-FOOTER:END -->
